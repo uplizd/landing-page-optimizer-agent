@@ -44,6 +44,17 @@ Browser  →  React UI  →  POST /api/run (proxy)  →  UPLIZD API  →  Landin
 
 ---
 
+## Extension ideas
+
+Ideas for fork-level or flow-level extensions **without changing this repo’s proxy/UI contract** (`POST /api/run`, chat in → chat out):
+
+- **Experiment backlog** — In the UPLIZD flow, add rules so the agent outputs a ranked table: hypothesis, primary metric, minimum sample, guardrails (e.g. bounce vs. conversion).
+- **Segment-aware optimization** — Extend `{rules}` so GA context is requested by traffic source or landing cohort before recommending copy or layout tests.
+- **Competitor tear-down mode** — Quick prompts that force Firecrawl + Web Search to produce a side-by-side (hero, CTA, proof, pricing cues) before suggesting tests on your URL.
+- **Locale / brand voice** — Extra Text Input or rules block for tone, forbidden claims, and language so outputs stay compliant while testing headlines.
+
+---
+
 ## Stack
 
 | Layer | Tech |
